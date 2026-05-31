@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>GLOBAL COUNTRY EXPLORER</title>
+    <link rel="stylesheet" href="index.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    />
+  </head>
+  <body>
+    <header>
+      <h3 id="main-heading">GLOBAL COUNTRY EXPLORER</h3>
+    </header>
+    <main>
+      <div id="input-block">
+        <div id="input-country-container">
+          <input
+            id="search-input"
+            type="text"
+            placeholder="Search Countris..."
+          />
+          <span class="material-symbols-outlined" id="search_icon">search</span>
+        </div>
+       <div id="filter-block">
+        <select id="continent-select">
+          <option value="all">Regions</option>
+          <option value="africa">Africa</option>
+          <option value="asia">Asia</option>
+          <option value="europe">Europe</option>
+          <option value="northamerica">North America</option>
+          <option value="oceania">Oceania</option>
+          <option value="southAmerica">South America</option>
+        </select>
+      </div>
+        </div>
+      </div>
+      <div id="Countris-showing-container"></div>
+    </main>
+    <script src="index.js"></script>
+  </body>
+</html>
